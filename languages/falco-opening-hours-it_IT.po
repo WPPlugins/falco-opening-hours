@@ -1,0 +1,480 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: falco-opening-hours\n"
+"POT-Creation-Date: 2026-12-02 09:07+0000\n"
+"PO-Revision-Date: 2026-12-02 09:07+0000\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: falco-opening-hours\n"
+
+#: includes/plugin.php:533
+msgid "+ special day or period"
+msgstr "+ giorno o periodo speciale"
+
+#: includes/plugin.php:526
+msgid "+ time slot"
+msgstr "+ fascia oraria"
+
+#: includes/plugin.php:525
+msgid "24 hours"
+msgstr "24 ore"
+
+#: includes/plugin.php:636
+msgid "Add another location"
+msgstr "Aggiungi un’altra sede"
+
+#: includes/plugin.php:535
+msgid "Add national holidays of this year"
+msgstr "Aggiungi le feste nazionali di quest’anno"
+
+#: includes/plugin.php:632
+msgid "Add the \"Opening hours\" block (also in the footer widgets), or paste:"
+msgstr "Aggiungi il blocco \"Orari di apertura\" (anche nei widget del piè di pagina), oppure incolla:"
+
+#: includes/plugin.php:662
+msgid "Added on the home page and on the pages that show the hours."
+msgstr "Aggiunti nella pagina iniziale e nelle pagine che mostrano gli orari."
+
+#: includes/plugin.php:621
+msgid "Address"
+msgstr "Indirizzo"
+
+#: includes/kit.php:75
+msgid "All Falco plugins"
+msgstr "Tutti i plugin Falco"
+
+#: includes/plugin.php:82
+msgid "Always open by day"
+msgstr "Orario continuato"
+
+#: includes/plugin.php:391
+msgid "As in the settings"
+msgstr "Come nelle impostazioni"
+
+#: includes/plugin.php:61
+msgid "Bar or café"
+msgstr "Bar o caffetteria"
+
+#: includes/plugin.php:58
+msgid "Business"
+msgstr "Attività"
+
+#: includes/kit.php:453
+msgid "Calculators for money, home, car and work."
+msgstr "Calcolatori per soldi, casa, auto e lavoro."
+
+#: includes/plugin.php:819
+msgid "Change days, times and holidays"
+msgstr "Cambia giorni, orari e ferie"
+
+#: includes/kit.php:469
+msgid "Close"
+msgstr "Chiudi"
+
+#: includes/plugin.php:247 includes/plugin.php:258 includes/plugin.php:524
+msgid "Closed"
+msgstr "Chiuso"
+
+#: includes/plugin.php:532
+msgid "Closed all day"
+msgstr "Chiuso tutto il giorno"
+
+#: includes/plugin.php:263
+msgid "Closed until %s"
+msgstr "Chiuso fino al %s"
+
+#: includes/plugin.php:249
+msgid "Closes in %s min"
+msgstr "Chiude tra %s min"
+
+#: includes/plugin.php:661
+msgid "Color"
+msgstr "Colore"
+
+#: includes/kit.php:455
+msgid "Convert images, audio, video and documents."
+msgstr "Converti immagini, audio, video e documenti."
+
+#: includes/plugin.php:528
+msgid "Copy Monday to all working days"
+msgstr "Copia il lunedì su tutti i giorni feriali"
+
+#: includes/kit.php:420
+msgid "Copy the settings to another site"
+msgstr "Copia le impostazioni su un altro sito"
+
+#: includes/plugin.php:624
+msgid "Country (2 letters, e.g. IT)"
+msgstr "Nazione (2 lettere, es. IT)"
+
+#: includes/plugin.php:62
+msgid "Craftsman (plumber, electrician...)"
+msgstr "Artigiano (idraulico, elettricista...)"
+
+#: includes/plugin.php:807
+msgid "Create a page \"Opening hours\" for me"
+msgstr "Crea per me una pagina \"Orari di apertura\""
+
+#: includes/plugin.php:635
+msgid "Create a page with these hours"
+msgstr "Crea una pagina con questi orari"
+
+#: includes/plugin.php:638
+msgid "Delete this location"
+msgstr "Elimina questa sede"
+
+#: includes/plugin.php:64
+msgid "Doctor or clinic"
+msgstr "Medico o studio medico"
+
+#: includes/plugin.php:783
+msgid "Done"
+msgstr "Fatto"
+
+#: includes/kit.php:421
+msgid "Download a file with the settings of this plugin and load it on your other sites."
+msgstr "Scarica un file con le impostazioni di questo plugin e caricalo sugli altri tuoi siti."
+
+#: includes/kit.php:424
+msgid "Export settings"
+msgstr "Esporta impostazioni"
+
+#: includes/plugin.php:327
+msgid "Falco Opening Hours: write your hours in the plugin page."
+msgstr "Falco Opening Hours: scrivi i tuoi orari nella pagina del plugin."
+
+#: includes/kit.php:470
+msgid "Falco apps"
+msgstr "Le app Falco"
+
+#: includes/kit.php:456
+msgid "Find professionals near you."
+msgstr "Trova professionisti vicino a te."
+
+#: includes/kit.php:471
+msgid "Free apps made by the same team as this plugin."
+msgstr "App gratuite fatte dalla stessa squadra di questo plugin."
+
+#: includes/plugin.php:529
+msgid "From"
+msgstr "Dal"
+
+#: includes/plugin.php:66
+msgid "Gym or sports center"
+msgstr "Palestra o centro sportivo"
+
+#: includes/plugin.php:63
+msgid "Hairdresser or beauty salon"
+msgstr "Parrucchiere o centro estetico"
+
+#: includes/plugin.php:610
+msgid "Holidays and special days"
+msgstr "Ferie e giorni speciali"
+
+#: includes/plugin.php:67
+msgid "Hotel or B&B"
+msgstr "Hotel o B&B"
+
+#: includes/plugin.php:580
+msgid "Hours saved. They are already on the site."
+msgstr "Orari salvati. Sono già nel sito."
+
+#: includes/kit.php:427
+msgid "Import settings"
+msgstr "Importa impostazioni"
+
+#: includes/kit.php:458
+msgid "Job offers near you."
+msgstr "Offerte di lavoro vicino a te."
+
+#: includes/plugin.php:613 includes/plugin.php:803
+msgid "Kind of business"
+msgstr "Tipo di attività"
+
+#: includes/plugin.php:630
+msgid "Live preview"
+msgstr "Anteprima dal vivo"
+
+#: includes/plugin.php:384
+msgid "Location"
+msgstr "Sede"
+
+#: includes/plugin.php:581
+msgid "Location deleted."
+msgstr "Sede eliminata."
+
+#: includes/plugin.php:83
+msgid "Lunch and dinner, closed on Monday"
+msgstr "Pranzo e cena, chiuso il lunedì"
+
+#: includes/kit.php:454
+msgid "Merge, split and fix PDF files."
+msgstr "Unisci, dividi e sistema i PDF."
+
+#: includes/plugin.php:80
+msgid "Mon-Fri 9-13 and 15-19, Saturday morning"
+msgstr "Lun-Ven 9-13 e 15-19, sabato mattina"
+
+#: includes/plugin.php:81
+msgid "Mon-Fri 9-18"
+msgstr "Lun-Ven 9-18"
+
+#: includes/plugin.php:82
+msgid "Mon-Sat 9-19 without break"
+msgstr "Lun-Sab 9-19 senza pausa"
+
+#: includes/plugin.php:612 includes/plugin.php:801
+msgid "Name"
+msgstr "Nome"
+
+#: includes/plugin.php:725
+msgid "New location"
+msgstr "Nuova sede"
+
+#: includes/plugin.php:797
+msgid "Next"
+msgstr "Avanti"
+
+#: includes/plugin.php:534
+msgid "No special days. Add holidays, closures or extra openings."
+msgstr "Nessun giorno speciale. Aggiungi ferie, chiusure o aperture straordinarie."
+
+#: includes/plugin.php:531
+msgid "Note shown to visitors (e.g. Summer holidays)"
+msgstr "Nota per i visitatori (es. Ferie estive)"
+
+#: includes/plugin.php:81
+msgid "Office"
+msgstr "Ufficio"
+
+#: includes/plugin.php:65
+msgid "Office or professional"
+msgstr "Ufficio o professionista"
+
+#: includes/plugin.php:629
+msgid "On closed special days, show a bar at the top of every page"
+msgstr "Nei giorni speciali di chiusura mostra una barra in alto in ogni pagina"
+
+#: includes/plugin.php:399 includes/plugin.php:657
+msgid "One line: today"
+msgstr "Una riga: oggi"
+
+#: includes/plugin.php:403 includes/plugin.php:658
+msgid "Only \"Open now\""
+msgstr "Solo \"Aperto adesso\""
+
+#: includes/plugin.php:523
+msgid "Open"
+msgstr "Aperto"
+
+#: includes/plugin.php:259
+msgid "Open 24 hours"
+msgstr "Aperto 24 ore"
+
+#: includes/plugin.php:246
+msgid "Open now"
+msgstr "Aperto adesso"
+
+#: includes/plugin.php:209 includes/plugin.php:383 includes/plugin.php:755
+msgid "Opening hours"
+msgstr "Orari di apertura"
+
+#: falco-opening-hours.php (Description)
+msgid "Opening hours with \"Open now\", more time slots, holidays and special days, more locations, closure bar and Google structured data. Live preview, block and shortcode. Free, 5 languages."
+msgstr "Orari di apertura con \"Aperto adesso\", più fasce orarie, ferie e giorni speciali, più sedi, barra di chiusura e dati strutturati per Google. Anteprima dal vivo, blocco e shortcode. Gratis, 5 lingue."
+
+#: includes/plugin.php:257
+msgid "Opens %1$s at %2$s"
+msgstr "Apre %1$s alle %2$s"
+
+#: includes/plugin.php:253
+msgid "Opens today at %s"
+msgstr "Apre oggi alle %s"
+
+#: includes/plugin.php:255
+msgid "Opens tomorrow at %s"
+msgstr "Apre domani alle %s"
+
+#: includes/plugin.php:582
+msgid "Page created with your hours."
+msgstr "Pagina creata con i tuoi orari."
+
+#: includes/plugin.php:620 includes/plugin.php:802
+msgid "Phone"
+msgstr "Telefono"
+
+#: includes/plugin.php:623
+msgid "Postcode"
+msgstr "CAP"
+
+#: includes/plugin.php:808
+msgid "Put my hours on the site"
+msgstr "Metti i miei orari nel sito"
+
+#: includes/plugin.php:632
+msgid "Put them on the site"
+msgstr "Mettili nel sito"
+
+#: includes/plugin.php:527
+msgid "Remove"
+msgstr "Togli"
+
+#: includes/plugin.php:60 includes/plugin.php:83
+msgid "Restaurant"
+msgstr "Ristorante"
+
+#: includes/kit.php:443 includes/plugin.php:631
+msgid "Save"
+msgstr "Salva"
+
+#: includes/kit.php:475
+msgid "See all Falco apps"
+msgstr "Vedi tutte le app Falco"
+
+#: includes/plugin.php:817
+msgid "See it on the site"
+msgstr "Guardalo nel sito"
+
+#: includes/kit.php:132 includes/plugin.php:649
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: includes/kit.php:427
+msgid "Settings file"
+msgstr "File delle impostazioni"
+
+#: includes/kit.php:217
+msgid "Settings imported."
+msgstr "Impostazioni importate."
+
+#: includes/kit.php:216
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: includes/plugin.php:59 includes/plugin.php:80
+msgid "Shop"
+msgstr "Negozio"
+
+#: includes/kit.php:476
+msgid "Show Falco apps"
+msgstr "Mostra le app Falco"
+
+#: includes/kit.php:243
+msgid "Skip the guide"
+msgstr "Salta la guida"
+
+#: includes/plugin.php:261
+msgid "Special hours"
+msgstr "Orario speciale"
+
+#: includes/plugin.php:653
+msgid "Standard style"
+msgstr "Stile standard"
+
+#: includes/plugin.php:594
+msgid "Start the 1-minute guide"
+msgstr "Avvia la guida di 1 minuto"
+
+#: includes/plugin.php:385
+msgid "Style"
+msgstr "Stile"
+
+#: includes/plugin.php:395 includes/plugin.php:656
+msgid "Table of the week"
+msgstr "Tabella della settimana"
+
+#: includes/kit.php:457
+msgid "Tables and orders for bars and restaurants."
+msgstr "Tavoli e comande per bar e ristoranti."
+
+#: includes/plugin.php:662
+msgid "Tell Google the opening hours (structured data)"
+msgstr "Comunica a Google gli orari (dati strutturati)"
+
+#: includes/plugin.php:889
+msgid "The opening hours are shown by a small script of this site. It does not collect personal data and does not send data to other services. If a closure bar is closed, this is remembered in the browser tab until it is closed."
+msgstr "Gli orari sono mostrati da un piccolo script di questo sito. Non raccoglie dati personali e non manda dati ad altri servizi. Se una barra di chiusura viene chiusa, lo ricorda la scheda del browser finché resta aperta."
+
+#: includes/plugin.php:632
+msgid "The second shows only \"Open now\", perfect in the header."
+msgstr "Il secondo mostra solo \"Aperto adesso\", perfetto in testata."
+
+#: includes/kit.php:218
+msgid "This file is not a settings file of this plugin."
+msgstr "Questo file non contiene le impostazioni di questo plugin."
+
+#: includes/plugin.php:386
+msgid "Title"
+msgstr "Titolo"
+
+#: includes/plugin.php:530
+msgid "To"
+msgstr "Al"
+
+#: includes/plugin.php:260
+msgid "Today"
+msgstr "Oggi"
+
+#: includes/plugin.php:622
+msgid "Town"
+msgstr "Comune"
+
+#: includes/plugin.php:609
+msgid "Up to 4 time slots per day. If you close after midnight, write it as it is (e.g. 19:00 - 02:00)."
+msgstr "Fino a 4 fasce al giorno. Se chiudi dopo mezzanotte, scrivilo così com’è (es. 19:00 - 02:00)."
+
+#: includes/plugin.php:815
+msgid "Visitors see if you are open right now. Google reads your hours too."
+msgstr "I visitatori vedono se sei aperto in questo momento. Anche Google legge i tuoi orari."
+
+#: includes/plugin.php:609
+msgid "Week"
+msgstr "Settimana"
+
+#: includes/plugin.php:791
+msgid "Which hours look most like yours?"
+msgstr "Quale orario somiglia di più al tuo?"
+
+#: includes/kit.php:170 includes/kit.php:326 includes/kit.php:353 includes/plugin.php:690 includes/plugin.php:828
+msgid "You are not allowed to do this."
+msgstr "Non hai il permesso di farlo."
+
+#: includes/plugin.php:797
+msgid "You will change every day and time in the next screen."
+msgstr "Nella schermata dopo cambi ogni giorno e orario."
+
+#: includes/kit.php:90
+msgid "Your Falco plugins: free, complete, in your language."
+msgstr "I tuoi plugin Falco: gratis, completi, nella tua lingua."
+
+#: includes/plugin.php:782 includes/plugin.php:799
+msgid "Your business"
+msgstr "La tua attività"
+
+#: includes/plugin.php:611
+msgid "Your business (for Google)"
+msgstr "La tua attività (per Google)"
+
+#: includes/plugin.php:781
+msgid "Your hours"
+msgstr "I tuoi orari"
+
+#: includes/plugin.php:594
+msgid "Your hours are not written yet"
+msgstr "I tuoi orari non sono ancora scritti"
+
+#: includes/plugin.php:811
+msgid "Your hours are on the site!"
+msgstr "I tuoi orari sono nel sito!"
+
+#: includes/plugin.php:48
+msgid "Your opening hours with \"Open now\", holidays and special days. Google reads them too."
+msgstr "I tuoi orari con \"Aperto adesso\", ferie e giorni speciali. Li legge anche Google."
+
+#: includes/plugin.php:251
+msgid "until %s"
+msgstr "fino alle %s"
+
